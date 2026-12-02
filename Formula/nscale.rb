@@ -5,21 +5,21 @@
 class Nscale < Formula
   desc "The Nscale CLI tool"
   homepage "https://console.nscale.com"
-  version "7.3.0"
+  version "7.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.0/nscale-cli_Darwin_x86_64.tar.gz"
-      sha256 "fad983a53918957682c764624e47ea119f2d2ce54e85374a3aa5d63094f1e214"
+      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.1/nscale-cli_Darwin_x86_64.tar.gz"
+      sha256 "873afc7a619c5c86f5558445efd10fc508b8454a99b737e67b383f080e86f834"
 
       define_method(:install) do
         bin.install "nscale"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.0/nscale-cli_Darwin_arm64.tar.gz"
-      sha256 "019307f26afa66519df69285d05413692c80bba24cb909b1ded9bd385edf1b56"
+      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.1/nscale-cli_Darwin_arm64.tar.gz"
+      sha256 "4a1342e151351de775dadcaf73a2f24ded2f451b68e1f04ed1c51ae67bef82ee"
 
       define_method(:install) do
         bin.install "nscale"
@@ -29,15 +29,15 @@ class Nscale < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.0/nscale-cli_Linux_x86_64.tar.gz"
-      sha256 "d5b8accbfc322a4c225e8ed122ce501399b5d714fff27c82b0bec9787dcaf6d9"
+      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.1/nscale-cli_Linux_x86_64.tar.gz"
+      sha256 "f40007bc3bdc75f2942e5f2ba72d7061a0cb005479642d03606ef71b0ad6aabe"
       define_method(:install) do
         bin.install "nscale"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.0/nscale-cli_Linux_arm64.tar.gz"
-      sha256 "82557788dd6e3ced3ee31f2c5e15c017ebda32e2a5b0cb49c965ba47d2398002"
+      url "https://github.com/nscaledev/homebrew-tap/releases/download/v7.3.1/nscale-cli_Linux_arm64.tar.gz"
+      sha256 "f5ce6ab74f8c95a8e6a0d29ccabe4b07ff22b897f8c854f4119efc30b81bb4d7"
       define_method(:install) do
         bin.install "nscale"
       end
